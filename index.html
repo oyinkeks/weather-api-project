@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Weather App</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="assets/main.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Weather Checker</h1>
+
+    <label for="locationSelect">Choose a city:</label>
+
+    <select id="locationSelect">
+      <option value="" selected disabled>Select a city</option>
+      <option value="Lagos">Lagos</option>
+      <option value="Toronto">Toronto</option>
+      <option value="London">London</option>
+      <option value="New York">New York</option>
+    </select>
+
+    <div id="status"></div>
+
+    <section id="result" class="hidden">
+      <h2 id="cityName"></h2>
+      <img id="weatherIcon" />
+      <p id="weatherText"></p>
+      <p id="temp"></p>
+      <p id="updated"></p>
+    </section>
+  </main>
+
+  <!-- Link JS -->
+  <script src="assets/main.js"></script>
+</body>
+</html>
